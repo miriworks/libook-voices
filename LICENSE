@@ -1,0 +1,43 @@
+Pocket TTS On-Device Voice Engine — Open Source Notices & Licenses
+
+======================================================================
+1. Runtime Adaptation (Apache License 2.0)
+======================================================================
+Pocket TTS CoreML Swift runtime and SentencePiece unigram loader adapted from:
+- soniqo/speech-swift (https://github.com/soniqo/speech-swift), Apache-2.0
+- FluidInference/FluidAudio (https://github.com/FluidInference/FluidAudio), Apache-2.0
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at:
+    http://www.apache.org/licenses/LICENSE-2.0
+
+======================================================================
+2. English Model Weights & Preset Voices (CC BY 4.0 / CC0)
+======================================================================
+- Model: Kyutai Pocket TTS (kyutai/pocket-tts, https://huggingface.co/kyutai/pocket-tts)
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+- CoreML INT8 Conversion: FluidInference/pocket-tts-coreml & aufklarer/Pocket-TTS-100M-CoreML-INT8
+  https://huggingface.co/aufklarer/Pocket-TTS-100M-CoreML-INT8 (CC BY 4.0)
+- Alba Voice Preset: Alba MacKenna via kyutai/tts-voices#alba-mackenna (CC BY 4.0)
+- Additional English Narrator Voices (Caro Davy, Peter Yearsley, Bill Boerst, Stuart Bell):
+  voice-zero curated LibriVox selections via kyutai/tts-voices & FluidInference/pocket-tts-coreml
+  License: CC0 1.0 Universal (Public Domain Dedication)
+
+======================================================================
+3. Korean Model Weights & Preset Voices (CC BY 4.0)
+======================================================================
+- Base Model: Kyutai Pocket TTS (CC BY 4.0)
+- Korean Community Distillation Model: ummjevel/pocket-tts-korean-100m-distilled
+  https://huggingface.co/ummjevel/pocket-tts-korean-100m-distilled (CC BY 4.0)
+- CoreML INT8 Conversion for LiBook:
+  Compiled directly from ummjevel/pocket-tts-korean-100m-distilled using scripts
+  adapted from FluidInference/mobius & soniqo/speech-swift (Apache-2.0), distributed
+  via miriworks/libook-voices (CC BY 4.0).
+- Default Korean Audiobook Voice Prompts in LiBook:
+  Encoded locally for LiBook using FluidInference mimi_encoderv2 from CC BY 4.0 reference
+  evaluation samples provided in ummjevel/pocket-tts-korean-100m-distilled (samples/0048,
+  samples/0008, samples/0456), projected via ummjevel flow_lm.speaker_proj_weight (CC BY 4.0).
+
+Full CC BY 4.0 license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Full Apache 2.0 license text: https://www.apache.org/licenses/LICENSE-2.0
